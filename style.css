@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Changa+One&display=swap');
+
+/* ── Changa One = font-heading (giống cô) ── */
+.font-heading, h1.font-heading, h2.font-heading {
+    font-family: 'Changa One', sans-serif !important;
+    font-style: italic;
+}
+
+/* ── Tailwind custom tokens của cô ── */
+:root {
+    --color-neutral-primary: #ffffff;
+    --color-neutral-primary-soft: #f9fafb;
+    --color-neutral-secondary-medium: #f3f4f6;
+    --color-neutral-secondary-soft: #f9fafb;
+    --color-neutral-tertiary: #e5e7eb;
+    --color-neutral-tertiary-medium: #d1d5db;
+    --color-border-default: #e5e7eb;
+    --color-border-default-medium: #d1d5db;
+    --color-text-heading: #111827;
+    --color-text-body: #6b7280;
+    --color-brand: #06b6d4;
+    --color-brand-strong: #0891b2;
+    --color-fg-brand: #0891b2;
+    --color-fg-success: #16a34a;
+    --color-bg-success-soft: #f0fdf4;
+    --color-fg-warning: #d97706;
+    --color-bg-warning-soft: #fffbeb;
+}
+
+.bg-neutral-primary          { background-color: var(--color-neutral-primary) !important; }
+.bg-neutral-primary-soft     { background-color: var(--color-neutral-primary-soft) !important; }
+.bg-neutral-secondary-medium { background-color: var(--color-neutral-secondary-medium) !important; }
+.bg-neutral-secondary-soft   { background-color: var(--color-neutral-secondary-soft) !important; }
+.bg-neutral-tertiary         { background-color: var(--color-neutral-tertiary) !important; }
+.bg-neutral-tertiary-medium  { background-color: var(--color-neutral-tertiary-medium) !important; }
+.bg-success-soft             { background-color: var(--color-bg-success-soft) !important; }
+.bg-warning-soft             { background-color: var(--color-bg-warning-soft) !important; }
+
+.text-heading    { color: var(--color-text-heading) !important; }
+.text-body       { color: var(--color-text-body) !important; }
+.text-fg-brand   { color: var(--color-fg-brand) !important; }
+.text-fg-success { color: var(--color-fg-success) !important; }
+.text-fg-warning { color: var(--color-fg-warning) !important; }
+
+.border-default        { border-color: var(--color-border-default) !important; }
+.border-default-medium { border-color: var(--color-border-default-medium) !important; }
+
+.rounded-base { border-radius: 0.5rem !important; }
+
+.focus\:ring-brand:focus         { --tw-ring-color: var(--color-brand) !important; }
+.focus\:border-brand:focus       { border-color: var(--color-brand) !important; }
+.hover\:bg-brand-strong:hover    { background-color: var(--color-brand-strong) !important; }
+.focus\:ring-brand-medium:focus  { --tw-ring-color: #67e8f9 !important; }
+.hover\:text-fg-brand:hover      { color: var(--color-fg-brand) !important; }
+
+/* ── Auth state ── */
+.isLogin  { display: none !important; }
+.isLogout { display: block !important; }
+.logged-in .isLogin  { display: block !important; }
+.logged-in .isLogout { display: none !important; }
+
+/* ── Read more link ── */
+.read-more { color: #7c3aed; font-weight: 600; }
+.read-more:hover { text-decoration: underline; }
+
+/* ── Blog / News styles ── */
+.news-date {
+    background: #06b6d4;
+    color: white;
+    font-family: 'Changa One', sans-serif;
+    font-style: italic;
+    min-width: 64px;
+    text-align: center;
+    padding: 8px 6px;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+/* ── Gallery hover zoom ── */
+.gallery-item { overflow: hidden; cursor: pointer; }
+.gallery-item img { transition: transform 0.3s ease; }
+.gallery-item:hover img { transform: scale(1.05); }
